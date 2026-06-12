@@ -5,264 +5,187 @@
 <h1 align="center">Aqenta Connect İndir</h1>
 
 <p align="center">
-  <strong>Restoran yazıcı & ÖKC entegrasyon programı</strong><br/>
-  Windows masaüstü uygulaması — yerel yazıcı, mali cihaz ve para çekmecesi yönetimi
+  <strong>Restoran yazıcı, ÖKC ve yerel donanım köprüsü</strong><br/>
+  Windows masaüstü uygulaması — yazıcı, mali cihaz ve para çekmecesi yönetimi
 </p>
 
 <p align="center">
-  <a href="https://github.com/akin-umit/aqenta-connect-releases/releases/latest">
-    <img src="https://img.shields.io/github/v/release/akin-umit/aqenta-connect-releases?style=for-the-badge&color=00b894&label=Son%20S%C3%BCr%C3%BCm" alt="Latest Release"/>
+  <a href="https://github.com/akin-umit/aqenta-connect-releases/releases/tag/v1.4.0">
+    <img src="https://img.shields.io/badge/current-v1.4.0-00b894?style=for-the-badge" alt="Current v1.4.0"/>
   </a>
-  <a href="https://github.com/akin-umit/aqenta-connect-releases/releases/latest">
-    <img src="https://img.shields.io/github/downloads/akin-umit/aqenta-connect-releases/total?style=for-the-badge&color=0984e3&label=%C4%B0ndirme" alt="Downloads"/>
+  <a href="https://github.com/akin-umit/aqenta-connect-releases/releases/download/v1.4.0/AqentaConnect.zip">
+    <img src="https://img.shields.io/badge/download-AqentaConnect.zip-0984e3?style=for-the-badge&logo=windows" alt="Download AqentaConnect.zip"/>
   </a>
   <img src="https://img.shields.io/badge/.NET-8.0-512BD4?style=for-the-badge" alt=".NET"/>
-  <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11%20(x64)-blue?style=for-the-badge" alt="Platform"/>
+  <img src="https://img.shields.io/badge/Windows-10%2F11%20x64-blue?style=for-the-badge" alt="Windows 10/11 x64"/>
 </p>
 
 ---
 
-## Nedir?
+## Current Release
 
-**Aqenta Connect**, Aqenta SaaS panelinden gelen yazdır / mali işlem komutlarını yerel donanıma ileten Windows masaüstü uygulamasıdır. Sistem tepsisinde çalışır, kaynak tüketimi minimumda tutar. Otomatik güncelleme, uzaktan yönetim ve rollback mekanizması ile kesintisiz çalışır.
+| Alan | Değer |
+|------|-------|
+| Current stable/active | `v1.4.0` |
+| mandatory | `false` |
+| Rollback | `v1.3.22` |
+| Release URL | https://github.com/akin-umit/aqenta-connect-releases/releases/tag/v1.4.0 |
+| Download URL | https://github.com/akin-umit/aqenta-connect-releases/releases/download/v1.4.0/AqentaConnect.zip |
+| EXE SHA256 | `8e18627c03ddc7a334e3072065b3446a27f9ee284cb31c3010bc42af289a9f4d` |
+| ZIP size | `58622296` |
+| ZIP content | `AqentaConnect.exe` |
 
-### Özellikler
-
-| Özellik | Açıklama |
-|---------|----------|
-| **Termal yazıcı** | ESC/POS uyumlu (USB, seri, ağ) — Epson, Bixolon, Star, Xprinter |
-| **ÖKC entegrasyonu** | Ödeme kaydedici cihaz — Z/X raporu, fiş kesme |
-| **Para çekmecesi** | Yazıcı üzerinden otomatik tetikleme |
-| **Otomatik güncelleme** | Periyodik sürüm kontrolü, ilerleme penceresi, CMD batch script |
-| **SHA256 checksum** | İndirilen dosya bütünlük doğrulaması |
-| **Rollback** | Güncelleme başarısız → otomatik eski sürüme dönüş |
-| **Uzaktan yönetim** | Panel üzerinden güncelleme, yeniden başlatma |
-| **Güncelleme geçmişi** | `update_history.log` ile sürüm geçişlerini kaydetme |
-| **Dashboard** | `http://localhost:19542/health` — durum özeti |
-| **Güvenlik** | AES-256-GCM şifreleme, DPAPI, localhost-only API |
-
----
-
-## Kurulum
-
-### İlk kurulum (tek sefer) — müşteri
-
-1. Aşağıdaki **AqentaConnect-Setup.exe** dosyasını indirin.
-2. Çalıştırın → **Program tanıtımı** → **Sözleşme** → **Kurulum klasörü** → Kur.
-3. Program otomatik başlar ve sistem tepsisine yerleşir.
-4. Aqenta panelinden **Ayarlar → Donanım** sayfasına gidin.
-5. **Kurulum anahtarı oluştur** ve **Aqenta Connect’e gönderin**.
-6. Hazır; agent yapılandırılır ve çalışır.
-
-### Otomatik güncelleme
-
-İlk kurulumdan sonra **yeniden Setup çalıştırmanız gerekmez**. Program kendini günceller:
-
-- Arka planda yeni sürüm kontrolü
-- Yeni sürüm varsa ilerleme penceresi ile indirme
-- **SHA256** ile dosya doğrulama
-- **CMD batch** ile EXE değişimi ve yeniden başlatma
-- Başarısız olursa **otomatik rollback**
-- İşlemler **güncelleme geçmişi** dosyasına yazılır
-
----
+Checksum ZIP dosyası için değil, ZIP içindeki `AqentaConnect.exe` dosyasının SHA256 değeridir.
 
 ## İndirme
 
-### İlk kurulum (önerilen)
+Current dağıtım paketi:
 
-<p align="center">
-  <a href="https://github.com/akin-umit/aqenta-connect-releases/releases/download/v1.3.19/AqentaConnect-Setup.exe">
-    <img src="https://img.shields.io/badge/%C4%B0ndir-AqentaConnect--Setup.exe-00b894?style=for-the-badge&logo=windows" alt="Download Setup"/>
-  </a>
-</p>
+[AqentaConnect.zip indir](https://github.com/akin-umit/aqenta-connect-releases/releases/download/v1.4.0/AqentaConnect.zip)
 
-> **AqentaConnect-Setup.exe** — İlk kurulum için Inno Setup kurulum paketi (~40–45 MB, sürüme göre değişebilir). Sonraki sürümler çoğunlukla otomatik gelir.
+Paket içeriği:
 
-### Otomatik güncelleme / tek dosya (ZIP)
-
-OTA ve tek EXE dağıtımı için release’lerde **AqentaConnect.zip** yayınlanır (içinde `AqentaConnect.exe`). **Standart müşteri yolu yine Setup’tır.**
-
-<p align="center">
-  <a href="https://github.com/akin-umit/aqenta-connect-releases/releases/latest/download/AqentaConnect.zip">
-    <img src="https://img.shields.io/badge/AqentaConnect.zip-tek%20EXE-6366f1?style=for-the-badge&logo=windows" alt="ZIP"/>
-  </a>
-</p>
-
-<details>
-<summary>Tek EXE doğrudan indirme (gelişmiş)</summary>
-
-[AqentaConnect.exe (latest)](https://github.com/akin-umit/aqenta-connect-releases/releases/latest/download/AqentaConnect.exe) — çoğu kullanıcı için gerekmez; güncelleme sistemi veya teknik dağıtım içindir.
-
-</details>
-
-[Tüm sürümler — Releases](https://github.com/akin-umit/aqenta-connect-releases/releases)
-
----
-
-## Teknik detaylar
-
-| Özellik | Değer |
-|---------|-------|
-| **Platform** | Windows 10/11 (x64) |
-| **Runtime** | .NET 8 (self-contained — ek kurulum gerekmez) |
-| **Boyut** | Setup ~40–45 MB; tek EXE ~60–70 MB (sürüme göre) |
-| **Yerel API** | `http://localhost:19542` |
-| **Veri klasörü** | `%LOCALAPPDATA%\AqentaConnect` |
-| **Şifreleme** | AES-256-GCM + Windows DPAPI |
-| **Başlangıç** | İsteğe bağlı Windows ile otomatik başlatma |
-| **Güncelleme** | Sürüm kaynağı + GitHub asset + CMD batch + rollback |
-| **Checksum** | SHA256 doğrulama |
-
-### API uç noktaları
-
-```
-GET  /health          → Agent durumu (sürüm, yazıcı, ÖKC, config)
-GET  /diagnostics     → Ayrıntılı tanı (bağlantı, config, sürüm)
-GET  /update-status   → Güncelleme durumu (status, percent, target)
-GET  /trigger-update  → Manuel güncelleme tetikle
-POST /setup           → Kurulum anahtarı gönder
-POST /print           → ESC/POS fiş yazdır
-POST /open-drawer     → Para çekmecesi aç
-POST /fiscal/sale     → ÖKC satış fişi
-GET  /fiscal/z-report → Z raporu
-GET  /fiscal/x-report → X raporu
+```text
+AqentaConnect.zip
+└── AqentaConnect.exe
 ```
 
-### Mimari (kaynak yapısı)
+Bu repo public/download odaklı release reposudur. Ana SaaS proje dokümantasyonu ve kaynak kodu ayrı repodadır.
 
-```
-AqentaConnect.exe (.NET 8, self-contained, single-file)
-├── Services/
-│   ├── AutoUpdater.cs            — Otomatik güncelleme (sürüm kaynağı → GitHub)
-│   ├── PrintJobPollingService.cs — print_jobs kuyruğundan iş alma
-│   ├── LocalHttpServer.cs        — HTTP API (19542, API key + rate limit)
-│   ├── SupabaseService.cs        — Supabase REST istemcisi
-│   ├── PrinterService.cs         — ESC/POS yazdırma
-│   └── FiscalDeviceService.cs    — ÖKC / mali cihaz
-├── ConfigProtector.cs            — Şifreli config yönetimi
-└── Program.cs                    — WinForms + arka plan servisleri
-```
+## Kurulum
 
-### Veri tabloları (panel tarafı — özet)
+1. `AqentaConnect.zip` dosyasını indirin.
+2. ZIP içinden `AqentaConnect.exe` dosyasını çıkarın.
+3. `AqentaConnect.exe` dosyasını çalıştırın.
+4. Restoran panelinde **Ayarlar → Donanım & Yazıcı** ekranına gidin.
+5. **Program Lisans Gönder** butonunu kullanın.
+6. Program lisansı ve config bilgisi otomatik alır.
 
-| Tablo | Açıklama |
+Current akışta kullanıcıya manuel token veya kurulum kodu gösterilmez. Token/kod kopyalama current kurulum yolu değildir.
+
+Config `installation_id + installation_secret` kimliğiyle oluşur. Secret değeri kullanıcıya, README'ye, loga veya rapora yazılmamalıdır.
+
+## Teknik Mimari Özeti
+
+v1.4.0, agent runtime'ını direct Supabase REST bağımlılığından Edge Gateway modeline taşıyan controlled release'tir.
+
+| Alan | v1.4.0 davranışı |
+|------|------------------|
+| Agent kimliği | `installation_id + installation_secret` |
+| Heartbeat | `agent-connect-heartbeat` |
+| Print jobs | `agent-connect-print-jobs` |
+| `agent_instances` | Direct REST write yerine gateway |
+| `print_jobs` | Direct REST poll/update yerine gateway |
+
+Çözülen ana problemler:
+
+- `agent_instances` direct REST 401 sorunu çözüldü.
+- `/rest/v1/print_jobs` direct REST 401 sorunu çözüldü.
+- Agent direct `/rest/v1/print_jobs` poll/update yapmaz.
+- Tenant context client payload'ından değil, installation kaydından türetilir.
+- Service-role write yalnızca Edge Function içinde yapılır.
+
+Print job gateway action modeli:
+
+- `poll`
+- `mark_printing`
+- `mark_printed`
+- `mark_failed`
+
+## Status Transition Guard
+
+`agent-connect-print-jobs` v1.4.0 ile server-side transition guard kullanır.
+
+| Geçiş | Davranış |
 |-------|----------|
-| `agent_versions` | Aktif sürüm, indirme adresi, checksum, zorunlu güncelleme bayrağı |
-| `agent_instances` | Kayıtlı agent’lar, sürüm, heartbeat, güncelleme durumu |
-| `print_jobs` | Yazdırma ve uzaktan komut kuyruğu (polling) |
+| `queued/pending -> printing` | izinli |
+| `printing -> done` | izinli |
+| `queued/pending/printing -> error` | izinli |
+| `done -> printing/error` | kapalı |
+| `error -> printing/done` | kapalı |
+| repeated action | idempotent / no-op |
 
----
+`self_update` failure path artık job'u `printing` durumunda bırakmayacak şekilde düzeltilmiştir.
 
-## Sürüm geçmişi
+## Auto-Update
 
-### v1.3.13 (23 Mart 2026)
+Agent update kontrolünü `agent_versions` active satırı üzerinden yapar.
 
-- Toplu dağıtım tek seferde tamamlandı: GitHub Release `v1.3.13` + `AqentaConnect.zip` yayımlandı.
-- Yazdırma akışında aynı sipariş için çift basım riskine karşı agent tarafında dedupe/idempotency koruması eklendi.
-- Kuyruk iş tipleri mutfak ve kapanış fişi için ayrıştırıldı (`kitchen_receipt`, `checkout_receipt`), eski `receipt` uyumu korundu.
-- `receipt_role` parse akışı güncellendi; mutfak/kasa fiş semantiği daha tutarlı hale getirildi.
+v1.4.0 dağıtım modeli:
 
-### v1.3.12 (22 Mart 2026)
+1. Active sürüm `1.4.0`, `mandatory=false`.
+2. Agent GitHub Release ZIP dosyasını indirir.
+3. ZIP içinden `AqentaConnect.exe` alınır.
+4. EXE SHA256 doğrulanır.
+5. Doğrulama başarılıysa EXE değiştirilir ve program yeniden başlatılır.
+6. Başarısız olursa rollback mekanizması devreye girer.
 
-- Mutfak fişinde sipariş notu, baskı sırası ve ürün satır notlarının daha düzgün basılması (panel ile uyumlu içerik).
-- Otomatik güncellemede dosya bütünlüğü doğrulamasının iyileştirilmesi.
+v1.3.22 → v1.4.0 auto-update testi GO vermiştir.
 
-### v1.3.11 (17 Mart 2026) — Cloud Print Pipeline
+## Test Kanıtları
 
-Yazdırma mimarisi tamamen bulut tabanlı pipeline’a taşındı. Agent artık doğrudan HTTP çağrısı almak yerine Supabase `print_jobs` tablosunu polling ile takip eder. KDS ve kasa paneli farklı cihazlardan (tablet, PC) açıldığı için `localhost` HTTP yaklaşımı terk edildi — tüm yazdırma işlemleri veritabanı üzerinden yürütülmektedir.
+- v1.4.0 manual canary GO.
+- Controlled `print_jobs` transition test GO.
+- v1.3.22 → v1.4.0 auto-update GO.
+- `/api/health` version=1.4.0 doğrulandı.
+- Heartbeat gateway başarılı.
+- `agent_instances.agent_version=1.4.0` doğrulandı.
+- `/rest/v1/print_jobs` 401 tekrar etmedi.
+- Queue boş kaldı.
+- `mandatory=true` yapılmadı.
 
-**Yeni özellikler:**
-- Cloud-first yazdırma: Tüm fiş işleri `print_jobs` tablosuna yazılır, agent polling ile alıp yazdırır
-- Uzaktan tanı: Agent her polling döngüsünde heartbeat gönderir; `agent_instances.update_message` üzerinden iş durumu ve hatalar izlenebilir
-- Otomatik hata yönetimi: Başarısız işler `error` olarak işaretlenir; geçici hatalar sonraki döngüde tekrar denenir
-- Uzaktan komutlar: `self_update` ve `restart` job tipleri
+## Sürüm Geçmişi
 
-**Mimari değişiklikler:**
-- KDS panelinden HTTP yazdırma çağrısı kaldırıldı — sadece DB INSERT
-- Dosya tabanlı duplicate koruması kaldırıldı — Supabase status filtresi yeterli
-- Startup zamanı ve 5 dakikalık `created_at` filtreleri kaldırıldı — bekleyen işler yaşa göre dışlanmaz
-- Veritabanı RLS politikaları genişletildi: agent için SELECT/UPDATE/INSERT; mutfak ve garson rolleri için yazma
+### v1.4.0 — current stable/active
 
-**Düzeltilen sorunlar:**
-- Agent’ın veritabanı yazma yetkisi eksikti — yazdırma başarılı olsa bile iş `printing` durumunda kalıyordu
-- Hatalı işler tekrar denenemiyor, dosyaya yazılıp kalıcı olarak atlanıyordu
-- KDS farklı cihazdan açıldığında `localhost` HTTP erişilemiyordu — yazdırma sessizce başarısız oluyordu
-- Garson sipariş teslim ettiğinde gereksiz fiş basılıyordu — fiş artık sadece kasa hesap kapanışında basılır
+- Gateway identity: `installation_id + installation_secret`.
+- Heartbeat gateway: `agent-connect-heartbeat`.
+- Print jobs gateway: `agent-connect-print-jobs`.
+- Direct REST 401 sorunları çözüldü.
+- Status transition guard eklendi.
+- `self_update` failure path düzeltildi.
+- Controlled canary ve auto-update testleri GO verdi.
 
-### v1.3.0 (17 Mart 2026)
+### v1.3.22 — rollback/history
 
-- Tüm akışlar anlık — gereksiz bekleme azaltıldı
-- Güncelleme kontrolü sıklaştırıldı; yeni sürüm bulununca indirme başlar
-- Agent poll ve heartbeat iyileştirmeleri
-- Owner panel: Supabase realtime (polling yok)
-- Ayarlar: tek adımda kurulum anahtarı gönderimi
-- Düzeltme: `print_jobs` payload→`content`, type→`job_type` (400 hatası)
-- Düzeltme: lisans sonrası agent yeniden başlatma
+- v1.4.0 için ana rollback sürümüdür.
+- Program Lisans Gönder / bootstrap düzeltmeleri içerir.
+- v1.4.0 sorununda active sürüm v1.3.22'ye alınabilir.
 
-### v1.2.9 (16 Mart 2026)
+### v1.3.21 / v1.3.20 / v1.3.18 — history/rollback
 
-- Uçtan uca smoke test (v1.2.8 → v1.2.9 otomatik güncelleme)
-- Uzaktan restart komutu (Owner panelden)
-- Güncelleme geçmişi loglama (`update_history.log`)
-- Installer: tanıtım + sözleşme + dizin seçimi
+- v1.3.21: lisans bekleme / Program Lisans Gönder UX düzeltmeleri.
+- v1.3.20: disk IO, polling, heartbeat, updater checksum hardening.
+- v1.3.18: önceki rollback zincirinde korunur.
 
-### v1.2.8
+Eski v1.3.x sürümler current download veya current stable olarak gösterilmez.
 
-- SHA256 checksum doğrulama (indirilen EXE bütünlük kontrolü)
-- Rollback mekanizması (CMD batch: başarısız → yedekten dönüş)
-- Tekil agent güncelleme (Owner panelde butonu)
+## Rollout Notları
 
-### v1.2.5 — v1.2.7
+- Broad müşteri rollout kontrollü yapılmalıdır.
+- Aktif gerçek müşteri agent yoksa v1.4.0 controlled active kabul edilir.
+- `mandatory=false` korunmalıdır.
+- Force/self_update print job ilk rollout aracı olarak kullanılmamalıdır.
+- Rollback gerektiğinde v1.4.0 pasifleştirilip v1.3.22 tekrar active yapılabilir.
 
-- `/diagnostics` uç noktası, API key bypass
-- WinForms ilerleme penceresi (indirme)
-- PowerShell → CMD batch script
-- HttpClient timeout düzeltmesi (ayrı download client, uzun timeout)
+## Sonraki Faz
 
-### v1.2.0 — v1.2.4
+`Aqenta Connect v1.5 / v1.4.x — Pending Device, Agent Control ve Kill Switch`
 
-- PowerShell ile yerinde güncelleme
-- Dashboard güncelleme durumu (ilerleme + buton)
-- Heartbeat UPSERT düzeltmesi
-- Windows Defender istisnası (kurulumda)
+Backlog:
 
-### v1.1.0
-
-- Yapılandırılmış durum kontrolü (ön uç entegrasyonu)
-
-### v1.0.1 — v1.0.3
-
-- Profesyonel fiş şablonu, yazıcı bilgisi panelde
-- KDS fiş fiyat düzeltmesi
-- Türkçe karakter ASCII transliterasyonu
-- Otomatik güncelleme (geri sayımlı onay)
-
-### v1.0.0 (15 Mart 2026)
-
-- İlk sürüm: Splash screen, GUI sihirbazı, AES-256-GCM şifreleme
-- ESC/POS yazdır (USB, seri, ağ), otomatik yazıcı keşfi, çoklu yazıcı
-- ÖKC entegrasyonu (Ingenico, Hugin, Profilo, Beko, Olivetti, Casio, Custom SpA)
-- Yerel HTTP API (`localhost:19542`), Supabase `print_jobs` polling
-- Sistem tepsisi, şifreli config, otomatik güncelleme
-
----
-
-## Güvenlik
-
-- Konfigürasyon dosyası **AES-256-GCM** ile şifrelenmiştir
-- Anahtar **Windows DPAPI** ile korunur (yalnızca o PC’de çözülebilir)
-- Yerel API sadece `localhost` üzerinden dinler — dış ağdan erişilemez
-- CORS ile yalnız izin verilen origin’ler kabul edilir
-- İndirilen güncellemeler **SHA256 checksum** ile doğrulanır
-- Güncelleme başarısız olursa **otomatik rollback** yapılır
-
----
+- Pending-device registration.
+- Panel cihaz yönetimi.
+- Installation pause/revoke.
+- Desired version / targeted update.
+- Restaurant/branch/installation scoped kill switch.
+- Gateway policy hardening.
+- Installer/setup profesyonel akış.
 
 ## Destek
 
-- **Web:** [aqenta.com.tr/destek](https://aqenta.com.tr/destek)
-- **E-posta:** destek@aqenta.com.tr
+- Web: https://aqenta.com.tr/destek
+- E-posta: destek@aqenta.com.tr
 
 ---
 
